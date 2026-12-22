@@ -1,0 +1,37 @@
+# PROMPT: PLANO GRATUITO DE ESTUDOS EM INTELIGÊNCIA ARTIFICIAL
+
+**Objetivo:** Criar um plano de formação em Inteligência Artificial (IA), gratuito, acessível e direcionado a pessoas que desejam mudar de carreira ou desenvolver novas habilidades profissionais.
+
+**PROMPT DE COMANDO:**
+
+Atue como um especialista em educação profissional, Inteligência Artificial e transição de carreira.
+
+Elabore um **plano de estudos gratuito de IA para iniciantes**, considerando as seguintes orientações:
+
+**1. Público-alvo:** Pessoas que trabalham em vendas, comércio, administração, educação, atendimento ou outras áreas, sem experiência em tecnologia.
+
+**2. Duração:** 6 meses, com 2 horas diárias de estudos, de segunda a sexta-feira, utilizando cursos gratuitos e online.
+
+**3. Cronograma mensal:**
+- **Mês 1:** Introdução à IA e ferramentas inteligentes.
+- **Mês 2:** Noções básicas de programação.
+- **Mês 3:** Organização e análise de informações.
+- **Mês 4:** Como a IA aprende e faz previsões.
+- **Mês 5:** Aplicações práticas da IA no trabalho.
+- **Mês 6:** Projeto final e preparação profissional.
+
+**4. Rotina semanal:** Segunda-feira: teoria; terça-feira: prática; quarta-feira: exercícios; quinta-feira: projetos; sexta-feira: revisão.
+
+**5. Cursos gratuitos:** Recomende conteúdos confiáveis da Microsoft Learn, Google, Curso em Vídeo, Kaggle e GitHub, incluindo links oficiais e possíveis custos opcionais.
+
+**6. Aplicações profissionais:** Apresente exemplos simples de utilização da IA em vendas, administração, comércio, educação e atendimento ao cliente.
+
+**7. Resultados esperados:** Desenvolver habilidades práticas, criar pequenos projetos, organizar um portfólio e preparar-se para oportunidades iniciais na área de IA, sem prometer emprego.
+
+**8. Linguagem e apresentação:**
+- Utilize português brasileiro simples e motivador.
+- Evite termos técnicos e explicações complexas.
+- Organize o conteúdo em títulos curtos, listas e tabelas.
+- Priorize exemplos do cotidiano profissional.
+- Produza um material resumido, de fácil leitura e visualização.
+- Limite o resultado final a uma página A4.
